@@ -16,7 +16,7 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 22,
     fontWeight: "bold",
-    color: "#059669", // Emerald-600 color match
+    color: "#059669",
   },
   subtitle: {
     fontSize: 10,
