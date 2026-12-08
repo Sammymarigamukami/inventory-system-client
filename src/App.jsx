@@ -65,6 +65,7 @@ function App() {
             <Route path="notifications" element={<Notificationpage />} />
             <Route path="Profilepage" element={<Profilepage />} />
             <Route path="supplier" element={<Supplierpage />} />
+            <Route path="Userstatus" element={<Userstatus />} />
             <Route path="activity-log" element={<Activitylogpage />} />
           </Route>
 

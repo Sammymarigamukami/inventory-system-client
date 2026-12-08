@@ -55,7 +55,7 @@ function Sidebar() {
       title: "Activity Log",
       path: `${rolePrefix}/activity-log`,
       icon: RxActivityLog,
-      roles: ["manager", "admin", "staff"]
+      roles: ["manager", "admin"]
     },
     {
       title: "Supplier",
@@ -79,7 +79,7 @@ function Sidebar() {
       title: "Stock Transaction",
       path: `${rolePrefix}/stock-transaction`,
       icon: RiStockLine,
-      roles: ["manager", "admin", "staff"]
+      roles: ["manager", "admin"]
     },
     {
       title: Authuser?.role === "admin" ? "Create Notifications" : "Notifications",
@@ -91,13 +91,13 @@ function Sidebar() {
       title: "Category",
       path: `${rolePrefix}/category`,
       icon: MdOutlineCategory,
-      roles: ["manager", "admin"]
+      roles: ["manager", "admin","staff"]
     },
     {
       title: "Users",
       path: `${rolePrefix}/Userstatus`,
       icon: LuUsers,
-      roles: ["manager"]
+      roles: ["manager", "admin"]
     }
   ];
 
